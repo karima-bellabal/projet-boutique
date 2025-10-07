@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>ma boutique</title>
+
+</head>
+<body>
+ 
+  <nav>
+    <h1>My Store</h1>
+    <div class="icon">
+         ♡
+    <span id="fav" class="style">0</span>
+    </div>
+     <div class="icon">
+        🛒
+    <span id="count" class="style">0</span>
+    </div>
+</nav>
+  <main>
+     
+     <h2>Ajouter un nouveau produit</h2>
+    <form id="productForm">
+     <input type="text" id="title" placeholder="nom de produit" required>
+     <input type="number" id="price" placeholder="prix de produit" required>
+     <input type="text" id="description" placeholder="description de produit" required>
+     <button type="submit">Ajouter</button>
+    </form>
+    <h1 id="titre">liste de produits</h1>
+    <div id="contenu"></div>
+    <script src="app.js"></script>
+  </main>  
+</body>
+</html>
